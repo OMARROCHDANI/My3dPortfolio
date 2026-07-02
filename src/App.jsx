@@ -3,6 +3,7 @@ import Hero from "./sections/Hero";
 import ServiceSummary from "./sections/ServiceSummary";
 import Services from "./sections/Services";
 import About from "./sections/About";
+import Works from "./sections/Works";
 import { ReactLenis } from "lenis/react";
 
 const App = () => {
@@ -13,6 +14,7 @@ const App = () => {
       <ServiceSummary />
       <Services />
       <About />
+      <Works />
       <section className="min-h-screen"></section>
       <section className="min-h-screen"></section>
 
