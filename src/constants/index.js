@@ -1,77 +1,77 @@
 // index.js
 export const servicesData = [
   {
-    title: "FullStack Development",
+    title: "Strategy & Discovery",
     description:
-      "Your business deserves a fast, secure, and future-proof digital foundation. I develop custom web apps with clean architecture, optimized databases, and seamless integrations—ensuring reliability at every layer.",
+      "Every successful project begins with a deep and deliberate understanding of your business, your audience, and the goals that truly drive your growth forward.",
     items: [
       {
-        title: "Backend Engineering",
+        title: "Qualification",
         description: "(REST/GraphQL APIs, Microservices, Auth Systems)",
       },
       {
-        title: "Frontend Excellence",
+        title: "Discovery",
         description: "(React, Vue, TypeScript, Interactive UI/UX)",
       },
       {
-        title: "Database Design",
+        title: "Research",
         description: "(SQL/NoSQL Optimization, Scalable Structures)",
       },
     ],
   },
   {
-    title: "DevOps & Cloud Solutions",
+    title: "Design & Experience",
     description:
-      "Deploying software shouldn't be a gamble. I automate infrastructure, enforce security, and leverage cloud platforms (AWS/Azure) to keep your app running smoothly—24/7, at any scale.",
+      "Beautiful design may capture attention at first glance, but it is thoughtful, strategic design that builds lasting trust and positions your brand with authority.",
     items: [
       {
-        title: "CI/CD Pipelines",
+        title: "Brand Direction",
         description: "(GitHub Actions, Docker, Kubernetes)",
       },
       {
-        title: "Server Management ",
+        title: "3D",
         description: "(Linux, Nginx, Load Balancing)",
       },
       {
-        title: "Performance Tuning",
+        title: "Motion Design",
         description: "(Caching, Compression, Lighthouse 90+ Scores)",
       },
     ],
   },
   {
-    title: "Security & Optimization",
+    title: "Development",
     description:
-      "Slow or hacked apps destroy trust. I harden security (XSS/SQLI protection, OAuth) and optimize bottlenecks so your app stays fast, safe, and scalable as you grow.",
+      "We don’t just build websites, we craft digital experiences with clear purpose, guided by insight and intention rather than assumptions or guesswork.",
     items: [
       {
-        title: "Code Audits",
+        title: "Frontend",
         description: "(Refactoring, Tech Debt Cleanup)",
       },
       {
-        title: "Pen Testing",
+        title: "Backend",
         description: "(Vulnerability Assessments)",
       },
       {
-        title: "SEO Tech Stack",
+        title: "Performance",
         description: "(SSR, Metadata, Structured Data)",
       },
     ],
   },
   {
-    title: "Web & Mobile Apps",
+    title: "Launch & Empowerment",
     description:
-      "A clunky interface can sink even the best ideas. I craft responsive, pixel perfect web and mobile apps (React Native/Flutter) that users love—bridging design and functionality seamlessly.",
+      "Nothing goes live until every detail is refined, ensuring your website is fast, reliable, and fully prepared to perform seamlessly for real users in the real world.",
     items: [
       {
-        title: "Cross-Platform Apps",
+        title: "Optimization",
         description: "(Single codebase for iOS/Android/Web)",
       },
       {
-        title: "PWAs",
+        title: "CMS Training",
         description: "(Offline mode, Push Notifications)",
       },
       {
-        title: "E-Commerce",
+        title: "Launch",
         description: "(Checkout flows, Payment Gateways, Inventory APIs)",
       },
     ],
@@ -80,102 +80,100 @@ export const servicesData = [
 export const projects = [
   {
     id: 1,
-    name: "Mobile Accessories E-commerce",
+    name: "3D Awwwards Portfolio",
     description:
-      "An online store specializing in phone accessories including cases, chargers, cables, and power banks with MagSafe compatibility.",
-    href: "",
-    image: "/assets/projects/mobile-accessories-store.jpg",
+      "My portfolio website, built with a 3D planet and innovative scroll-triggered animations. It has been recognized with a Mobile Excellence Award on Awwwards for its creative use of WebGL and GSAP scroll animations.",
+    href: "https://tamkeenweb.netlify.app/",
+    image: "/assets/projects/3d_Awwards.png",
     bgImage: "/assets/backgrounds/blanket.jpg",
     frameworks: [
       { id: 1, name: "React" },
-      { id: 2, name: "Next.js" },
-      { id: 3, name: "Node.js" },
-      { id: 4, name: "MongoDB" },
-      { id: 5, name: "Tailwind CSS" },
+      { id: 2, name: "Three.js" },
+      { id: 3, name: "GSAP" },
+      { id: 4, name: "Tailwind CSS" },
+      { id: 5, name: "Drei" },
+
     ],
   },
   {
     id: 2,
-    name: "Plant Shop E-commerce",
+    name: "Appliance Repair Service Landing Page",
     description:
-      "An online store specializing in rare and decorative plants with a clean, user-friendly interface.",
-    href: "",
-    image: "/assets/projects/plant-shop.jpg",
+      "Immersive digital portfolio with a 3D interactive planet, seamless scroll-triggered animations, and a high-end aesthetic.",
+    href: "https://bihfih-electromenager.com/",
+    image: "/assets/projects/Appliance_repair.png",
     bgImage: "/assets/backgrounds/curtains.jpg",
     frameworks: [
       { id: 1, name: "React" },
-      { id: 2, name: "Next.js" },
-      { id: 3, name: "Stripe API" },
-      { id: 4, name: "Tailwind CSS" },
+      { id: 2, name: "GSAP" },
+      { id: 3, name: "TAILWIND CSS" },
     ],
   },
   {
     id: 3,
-    name: "Apple Tech Marketplace",
+    name: "Luxury Watch Landing Page (Concept)",
     description:
-      "An e-commerce platform for Apple products and accessories with deals and category filtering.",
-    href: "",
-    image: "/assets/projects/apple-tech-store.jpg",
+      "A cinematic landing experience with premium animation sequencing and high visual impact.",
+    href: "https://tamkeennoir.netlify.app/",
+    image: "/assets/projects/Watch_concept.jpg",
     bgImage: "/assets/backgrounds/map.jpg",
     frameworks: [
-      { id: 1, name: "Blazor" },
-      { id: 2, name: "ASP.NET Core" },
-      { id: 3, name: "SQL Server" },
-      { id: 4, name: "Bootstrap" },
+      { id: 1, name: "Vanilla JS" },
+      { id: 2, name: "CSS" },
+      { id: 3, name: "GSAP" },
+
     ],
   },
   {
     id: 4,
-    name: "Electronics & Gadgets Store",
+    name: "Aston Martin Vantage UI concept.",
     description:
-      "A multi-category online shop featuring electronics, home appliances, and gaming gear with special offers.",
-    href: "",
-    image: "/assets/projects/electronics-store.jpg",
+      "A Figma prototype of an automotive hero section, featuring a custom design system and an interactive color-switcher between three finishes. Used Smart Animate to prototype smooth transitions between the car image, background gradient, and accent colors",
+    href: "https://www.instagram.com/p/DXr4saTDNd-/",
+    image: "/assets/projects/Aston_Martin.jpg",
     bgImage: "/assets/backgrounds/poster.jpg",
     frameworks: [
-      { id: 1, name: "Vue.js" },
-      { id: 2, name: "Laravel" },
-      { id: 3, name: "MySQL" },
-      { id: 4, name: "SCSS" },
+      { id: 1, name: "Figma" },
+
     ],
   },
-  {
-    id: 5,
-    name: "Home Decor Marketplace",
-    description:
-      "A curated collection of designer home decor items, including furniture and artisan vases.",
-    href: "",
-    image: "/assets/projects/home-decor-store.jpg",
-    bgImage: "/assets/backgrounds/table.jpg",
-    frameworks: [
-      { id: 1, name: "Angular" },
-      { id: 2, name: "Firebase" },
-      { id: 3, name: "GraphQL" },
-      { id: 4, name: "Material UI" },
-    ],
-  },
-  {
-    id: 6,
-    name: "Digital Game Store",
-    description:
-      "A gaming platform featuring discounted titles, top sellers, and genre-based browsing.",
-    href: "",
-    image: "/assets/projects/game-store.jpg",
-    bgImage: "/assets/backgrounds/curtains.jpg",
-    frameworks: [
-      { id: 1, name: "Svelte" },
-      { id: 2, name: "Node.js" },
-      { id: 3, name: "MongoDB" },
-      { id: 4, name: "Chakra UI" },
-    ],
-  },
+  // {
+  //   id: 5,
+  //   name: "Home Decor Marketplace",
+  //   description:
+  //     "A curated collection of designer home decor items, including furniture and artisan vases.",
+  //   href: "",
+  //   image: "/assets/projects/home-decor-store.jpg",
+  //   bgImage: "/assets/backgrounds/table.jpg",
+  //   frameworks: [
+  //     { id: 1, name: "Angular" },
+  //     { id: 2, name: "Firebase" },
+  //     { id: 3, name: "GraphQL" },
+  //     { id: 4, name: "Material UI" },
+  //   ],
+  // },
+  // {
+  //   id: 6,
+  //   name: "Digital Game Store",
+  //   description:
+  //     "A gaming platform featuring discounted titles, top sellers, and genre-based browsing.",
+  //   href: "",
+  //   image: "/assets/projects/game-store.jpg",
+  //   bgImage: "/assets/backgrounds/curtains.jpg",
+  //   frameworks: [
+  //     { id: 1, name: "Svelte" },
+  //     { id: 2, name: "Node.js" },
+  //     { id: 3, name: "MongoDB" },
+  //     { id: 4, name: "Chakra UI" },
+  //   ],
+  // },
 ];
 export const socials = [
-  { name: "Instagram", href: "https://www.instagram.com/ali.sanatidev/reels/" },
+  { name: "Instagram", href: "https://www.instagram.com/tamkeenagency/" },
   {
-    name: "Youtube",
-    href: "https://www.youtube.com/channel/UCZhtUWTtk3bGJiMPN9T4HWA",
+    name: "Whatsapp",
+    href: "https://wa.me/212785628859",
   },
-  { name: "LinkedIn", href: "https://www.linkedin.com/in/ali-sanati/" },
-  { name: "GitHub", href: "https://github.com/Ali-Sanati" },
+  // { name: "LinkedIn", href: "https://www.linkedin.com/in/ali-sanati/" },
+  // { name: "GitHub", href: "https://github.com/Ali-Sanati" },
 ];

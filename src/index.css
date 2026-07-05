@@ -115,6 +115,12 @@
   }
 }
 
+@media (min-width: 768px) {
+  html {
+    font-size: 12px;
+  }
+}
+
 body {
   background: #e5e5e0;
   color: black;
@@ -128,17 +134,17 @@ body {
 }
 
 @utility banner-text-responsive {
-  @apply text-[68px] sm:text-[118px] md:text-[126px] lg:text-[152px] leading-9 sm:leading-16 lg:leading-20;
+  @apply text-[51px] sm:text-[89px] md:text-[95px] lg:text-[114px] leading-9 sm:leading-16 lg:leading-20;
 }
 
 @utility value-text-responsive {
-  @apply text-2xl md:text-[26px] lg:text-[32px];
+  @apply text-2xl md:text-[20px] lg:text-[24px];
 }
 
 @utility marquee-text-responsive {
-  @apply text-[28px] sm:text-[36px] lg:text-[42px];
+  @apply text-[21px] sm:text-[27px] lg:text-[32px];
 }
 
 @utility contact-text-responsive {
-  @apply text-[42px] sm:text-[52px] md:text-[62px] lg:text-[100px];
+  @apply text-[32px] sm:text-[39px] md:text-[47px] lg:text-[75px];
 }

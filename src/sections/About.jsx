@@ -5,15 +5,16 @@ import { useGSAP } from "@gsap/react";
 import gsap from "gsap";
 
 const About = () => {
-  const text = `Passionate about clean architecture
-    I build scalable, high-performance solutions
-    from prototype to production`;
-  const aboutText = `Obsessed with building fast, intuitive apps—from pixel-perfect React UIs to bulletproof serverless backends. Every line of code is a promise: quality that users feel.
-  When I’m not shipping:
-⚡️ Open-sourcing my latest experiment (or hacking on yours)
-🎥 Teaching devs on Twitch/YouTube—because rising tides lift all ships
-🧗 Rock climbing (problem-solving with real stakes)
-🎸 Strumming chords while CI pipelines pass (multitasking at its finest)`;
+  const text = `Passionate about meaningful digital experiences
+We build premium websites and applications
+from strategy to launch.`;
+  const aboutText = `Exceptional websites are built with purpose, not assumptions. Every project begins with research, evolves through strategy and design, and is engineered for performance, accessibility, and long-term growth.
+
+Our approach is simple:
+🔍 Understand before creating
+🎨 Design with intention
+⚙️ Build with precision
+🚀 Launch with confidence`;
   const imgRef = useRef(null);
   useGSAP(() => {
     gsap.to("#about", {
@@ -50,7 +51,7 @@ const About = () => {
       <div className="flex flex-col items-center justify-between gap-16 px-10 pb-16 text-xl font-light tracking-wide lg:flex-row md:text-2xl lg:text-3xl text-white/60">
         <img
           ref={imgRef}
-          src="images/man.jpg"
+          src="images/planet.png"
           alt="man"
           className="w-md rounded-3xl"
         />
