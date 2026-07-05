@@ -6,8 +6,8 @@ import AnimatedHeaderSection from "../components/AnimatedHeaderSection";
 const Hero = () => {
   const isMobile = useMediaQuery({ maxWidth: 853 });
   const text = `We build websites that look amazing,
-work flawlessly and help businesses
-grow.`;
+load fast and help businesses
+grow Insha'Allah.`;
   return (
     <section id="home" className="flex flex-col justify-end min-h-screen">
       <AnimatedHeaderSection
