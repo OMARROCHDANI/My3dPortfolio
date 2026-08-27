@@ -12,7 +12,7 @@ grow Insha'Allah.`;
     <section id="home" className="flex flex-col justify-end min-h-screen">
       <AnimatedHeaderSection
         subTitle={"404 No Bugs Found"}
-        title={"Tamkeen"}
+        title={"Omar Rochdani"}
         text={text}
         textColor={"text-black"}
       />
